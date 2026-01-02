@@ -1,38 +1,246 @@
 .App {
-  text-align: center;
+  display: flex;
+  flex-direction: row;
+  background-color: rgb(4, 0, 90);
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.header{
+  display: flex;
+  flex-direction: column;
+  width: 20vw;
+  height: 100vh;
+  background-color: rgb(0, 3, 59);
+  padding: 5vh 0;
+  border-right: 3px solid rgb(30, 0, 255);
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.header .logo{
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  text-align: center;
+  gap: 2vh;
+  padding-bottom: 3vh;
+  border-bottom: 3px solid rgb(30, 0, 255);
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.header .logo i{
+  font-size: 10vh;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.header .links{
+  display: flex;
+  flex-direction: column;
+}
+.header .links .link{
+  padding: 1.5vh 0 1.5vh 2.5vh;
+  transition: background 0.3s ease;
+  text-decoration: none;
+  color: white;
+  border-bottom: 1px solid rgb(30, 0, 255);
+}
+
+.header .links .link:hover{
+  background-color: rgba(255, 255, 255, 0.055);
+}
+
+.kalitim{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 80vw;
+  gap: 8vw;
+  padding: 5vh 15vh 5vh 15vh;
+}
+
+.kalitim .head{
+  color: white;
+}
+
+.kalitim .analiz{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.kalitim .analiz .info{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  column-gap: 3vh;
+  row-gap: 5vh;
+  width: 30vw;
+}
+
+.kalitim .analiz .info .options{
+  display: flex;
+  flex-direction: row;
+  gap: 1vw;
+}
+
+.kalitim .analiz .info label{
+  color: white;
+  font-size: 1.2vw;
+}
+
+.kalitim .analiz .info select{
+  width: 5vw;
+  height: 2vw;
+  text-align: center;
+  background-color: #008cff;
+  outline: none;
+  border: 1px solid blue;
+  border-radius: 1vw;
+  transition: background 0.2s ease;
+  color: white;
+}
+
+.kalitim .analiz .info select:hover{
+  background-color: #008cffa0;
+}
+
+.kalitim .analiz .info button{
+  background-color: #008cff;
+  width: 6.5vw;
+  height: 2.5vw;
+  border: 1px solid blue;
+  border-radius: 1vw;
+  transition: background 0.2s ease;
+  color: white;
+}
+
+.kalitim .analiz .info button:hover{
+  background-color: #008cffa0;
+}
+
+.kalitim .analiz .result{
+  display: flex;
+  flex-direction: column;
+  margin-top: 5vh;
+  gap: 1vw;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
   }
-  to {
-    transform: rotate(360deg);
+
+  .top {
+    display: flex;
+    justify-content: space-between;
+    width: 200px;
+    margin-bottom: 50px;
   }
+
+  .bottom {
+    display: flex;
+    justify-content: space-between;
+    width: 400px;
+    margin-top: 50px;
+  }
+
+  .node {
+    width: 50px;
+    height: 50px;
+    background-color: #008cff;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+  }
+
+  /* Çizgiler */
+  .line-top-bottom {
+    position: relative;
+    width: 2px;
+    height: 50px;
+    background-color: white;
+    margin: 0 auto;
+  }
+
+.kan{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 80vw;
+  gap: 8vw;
+  padding: 5vh 15vh 5vh 15vh;
+}
+
+.kan .head{
+  color: white;
+}
+
+.kan .analiz{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.kan .analiz .info{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  column-gap: 3vh;
+  row-gap: 5vh;
+  width: 30vw;
+}
+
+.kan .analiz .info .options{
+  display: flex;
+  flex-direction: row;
+  gap: 1vw;
+}
+
+.kan .analiz .info label{
+  color: white;
+  font-size: 1.2vw;
+}
+
+.kan .analiz .info select{
+  width: 5vw;
+  height: 2vw;
+  text-align: center;
+  background-color: #008cff;
+  outline: none;
+  border: 1px solid blue;
+  border-radius: 1vw;
+  transition: background 0.2s ease;
+  color: white;
+}
+
+.kan .analiz .info select:hover{
+  background-color: #008cffa0;
+}
+
+.kan .analiz .info button{
+  background-color: #008cff;
+  width: 6.5vw;
+  height: 2.5vw;
+  border: 1px solid blue;
+  border-radius: 1vw;
+  transition: background 0.2s ease;
+  color: white;
+}
+
+.kan .analiz .info button:hover{
+  background-color: #008cffa0;
+}
+
+.kan .analiz .result{
+  display: flex;
+  flex-direction: column;
+  margin-top: 5vh;
+  gap: 1vw;
 }
